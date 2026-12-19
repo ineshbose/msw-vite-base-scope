@@ -1,0 +1,14 @@
+{
+  "name": "msw-vite-base-scope",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1"
+  },
+  "devDependencies": {
+    "msw": "3.0.12"
+  }
+}
